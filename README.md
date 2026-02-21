@@ -1,16 +1,21 @@
-## Hi there 👋
+##Hi, I'm Sunny
 
-<!--
-**sunhumbre/sunhumbre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data & Business Operations Analyst with experience in e-commerce operations, client support and revenue analytics.
 
-Here are some ideas to get you started:
+🔎 Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Revenue Optimization
+
+Operational Risk Analysis
+
+Customer Segmentation and Support
+
+SQL & Business Intelligence
+
+🛠 Tools
+
+SQL (MySQL)
+
+Excel
+
+Power BI (Learning)
